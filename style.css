@@ -446,9 +446,18 @@ button:focus-visible {
     font-size: 12px;
 }
 
+.project-links,
+.project-card > .project-link {
+    margin-top: auto;
+}
+
+.project-links {
+    display: flex;
+    flex-direction: column;
+}
+
 .project-link {
     display: inline-block;
-    margin-top: auto;
     padding-top: 12px;
     color: var(--accent);
     font-size: 14px;
@@ -734,6 +743,12 @@ button:focus-visible {
         flex-direction: column;
         align-items: flex-start;
         gap: 16px;
+    }
+}
+
+@media (max-width: 340px) {
+    .project-card {
+        padding-inline: 20px;
     }
 }
 

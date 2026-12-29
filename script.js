@@ -39,8 +39,8 @@ const translations = {
         metricLeads:
             "Tunnistettua potentiaalista myyjäliidiä",
 
-        metricProjects:
-            "Esiteltyä kehitysprojektia",
+        metricBusiness:
+            "Kaupallinen ohjelmistoyritys",
 
         /* Projects */
 
@@ -53,27 +53,39 @@ const translations = {
 
         operational: "Käytössä",
 
-        inDevelopment: "Kehityksessä",
+        liveProduction: "Tuotannossa",
 
         projectDocumentation:
             "Projektikuvaus ↗",
 
-        architectureRoadmap:
-            "Arkkitehtuuri ja kehityssuunnitelma ↗",
+        businessWebsite:
+            "Yrityksen verkkosivusto ↗",
+
+        architectureDocumentation:
+            "Arkkitehtuuri ja tekninen dokumentaatio ↗",
 
         /* Project 01 */
 
-        project1Title:
-            "Tekoälypohjainen tutkimus- ja raportointijärjestelmä",
+        project1Subtitle:
+            "Tekoälyä hyödyntävä ohjelmistoliiketoiminta ja moniagenttiarkkitehtuuri",
 
         project1Description:
-            "Suomalaiselle verkkokauppamarkkinapaikalle kehitetty ajastettu tekoälypohjainen tutkimus- ja raportointijärjestelmä. Seitsemän erikoistunutta tekoälyroolia työskentelee koordinoidussa viikoittaisessa työnkulussa liiketoiminnan kehittämisen ja tiedolla johtamisen tukena.",
+            "Perustamani ohjelmistoyritys yhdistää tekoälyavusteisen ohjelmistokehityksen, moniagenttijärjestelmien orkestroinnin tutkimuksen, hybridilaskennan ja kaupallisen toiminnan. Toteutin hankkeen arkkitehtuurin suunnittelusta kaupalliseen julkaisuun hyödyntämällä käytössäni olleita laskentaresursseja.",
 
-        aiRoles: "Erikoistunutta tekoälyroolia",
+        definedRoles: "Määriteltyä tekoälyagentin roolia",
 
-        weekly: "Viikoittain",
+        orchestrationTests: "Hyväksyttyä orkestrointitestiä",
 
-        execution: "Ajastettu suoritus",
+        live: "Käytössä",
+
+        infrastructure: "Kaupallinen infrastruktuuri",
+
+        paid: "Maksettu",
+
+        customerPilot: "Ensimmäinen asiakaspilotti",
+
+        project1Note:
+            "Kaupallinen ohjelmisto on julkaistu ja ensimmäinen maksullinen asiakaspilotti on alkanut. Maksujen käsittely ja digitaalinen toimitus toimivat tuotannossa. Autonomisen orkestroinnin tutkimus ja tuotekehitys jatkuvat.",
 
         /* Project 02 */
 
@@ -96,20 +108,17 @@ const translations = {
 
         /* Project 03 */
 
-        project3Subtitle:
-            "Autonominen multi-agent-arkkitehtuuri",
+        project3Title:
+            "Tekoälypohjainen tutkimus- ja raportointijärjestelmä",
 
         project3Description:
-            "Itsenäinen tutkimus- ja kehitysprojekti, jossa kehitetään modulaarista tekoälyagenttien arkkitehtuuria, hallittua autonomiaa, hybridilaskentaa, operatiivista koordinointia ja ihmisen valvomaa päätöksentekoa.",
+            "Suomalaiselle verkkokauppamarkkinapaikalle kehitetty ajastettu tekoälypohjainen tutkimus- ja raportointijärjestelmä. Seitsemän erikoistunutta tekoälyroolia työskentelee koordinoidussa viikoittaisessa työnkulussa liiketoiminnan kehittämisen ja tiedolla johtamisen tukena.",
 
-        definedRoles: "Määriteltyä agenttiroolia",
+        aiRoles: "Erikoistunutta tekoälyroolia",
 
-        hybrid: "Hybridi",
+        weekly: "Viikoittain",
 
-        infrastructure: "Infrastruktuurin suunnittelu",
-
-        project3Note:
-            "Aktiivinen tutkimus- ja kehitysprojekti. Arkkitehtuurin suunnittelu, tekninen toteutus ja toiminnallinen testaus etenevät vaiheittain.",
+        execution: "Ajastettu suoritus",
 
         /* Expertise */
 
